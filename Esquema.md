@@ -1,1 +1,1 @@
-![](http://prnt.sc/cxjwca)
+![](http://image.prntscr.com/image/08215eb78eb448f880eb750f893baf8a.png)
